@@ -142,13 +142,13 @@ export default function MemoryGame() {
               ← Games
             </Link>
             <div className="flex items-center gap-4 text-[.85rem] font-bold text-text-mid">
-              <span>{Math.floor(seconds / 60).toString().padStart(2,'0')}:{(seconds % 60).toString().padStart(2,'0')}</span>
-              <span>{moves} moves</span>
-              <span>{matched}/{DIFF_CONFIG[diff].pairs} matched</span>
+              <span>⏱ {Math.floor(seconds / 60).toString().padStart(2,'0')}:{(seconds % 60).toString().padStart(2,'0')}</span>
+              <span>🃏 {moves} moves</span>
+              <span>✓ {matched}/{DIFF_CONFIG[diff].pairs}</span>
             </div>
           </div>
           <div className="text-center mb-4">
-            <h1 className="font-display text-[2rem] text-text-deep mb-2">Memory Match</h1>
+            <h1 className="font-display text-[2rem] text-text-deep mb-2">🧠 Memory Match</h1>
             <p className="text-text-mid text-[.9rem]">Find all the matching pairs!</p>
           </div>
           {/* Difficulty */}
@@ -222,7 +222,7 @@ export default function MemoryGame() {
             onClick={() => reset()}
             className="btn-sia text-white font-display text-[.95rem] px-7 py-3"
             style={{ background: 'linear-gradient(135deg,#7A5CAA,#AABFE0)' }}>
-            Shuffle &amp; Restart
+            🔄 Shuffle & Restart
           </motion.button>
         </div>
 

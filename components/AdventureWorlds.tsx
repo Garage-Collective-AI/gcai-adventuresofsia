@@ -282,7 +282,7 @@ function LatestStoryScene() {
       {/* Bunny */}
       <div style={{ position:'absolute', bottom:0, left:'50%', transform:'translateX(-48%)',
         width:168, height:196 }}>
-        <Image src="/images/sia-character.webp" alt="Sia on the rainbow bridge"
+        <Image src="/images/sia-character.png" alt="Sia on the rainbow bridge"
           width={220} height={250} className="w-full h-full object-contain"
           style={{ filter:'drop-shadow(0 10px 22px rgba(147,117,242,0.28))' }} />
       </div>
