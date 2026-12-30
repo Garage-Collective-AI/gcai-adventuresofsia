@@ -28,8 +28,6 @@
   --bg-sunshine:  #FFE9A8;
   --bg-mint:      #DDF7E4;
   --bg-peach:     #FFE2D3;
-  --bg-sky:       #B8E7FF;
-  --bg-lilac:     #E8DCFF;
   --bg-white:     #FFFFFF;
   --border:       #ECE8F5;
 }
@@ -90,7 +88,7 @@ button:focus-visible, a:focus-visible {
   z-index: 99999;
   transform: translate(-50%, -50%);
   transition: width .2s ease, height .2s ease, background .2s ease;
-  box-shadow: 0 0 8px rgba(168,140,255,0.6);
+  mix-blend-mode: multiply;
 }
 .cursor-ring {
   width: 42px; height: 42px;
